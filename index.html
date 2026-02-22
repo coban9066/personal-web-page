@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mehmet Çoban | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="bg__mesh"></div>
+    <div class="bg__orb bg__orb--1"></div>
+    <div class="bg__orb bg__orb--2"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__noise"></div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <nav class="nav">
+      <div class="nav__brand">
+        <span class="nav__dot"></span>
+        <span>Mehmet Çoban</span>
+      </div>
+      <div class="nav__links">
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+      <a class="btn btn--ghost" href="#iletisim">Bir iş konuşalım</a>
+    </nav>
+
+    <div class="hero__grid">
+      <div class="hero__content">
+        <p class="eyebrow">Bir kaç kod, çokça mutluluk</p>
+        <h1>Başarmak için denemek gerekir.</h1>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projeler">Projeleri Gör</a>
+          <a class="btn btn--ghost" href="#yetenekler">Yetenekler</a>
+        </div>
+      </div>
+
+      <div class="hero__panel hero__panel--code">
+        <div class="code__header">
+          <span>intro.py</span>
+          <div class="code__dots"><i></i><i></i><i></i></div>
+        </div>
+        <pre><code>
+<span class="code__line"># merhaba</span>
+<span class="code__line type-line" data-text='name = "Mehmet Çoban"'></span>
+<span class="code__line type-line" data-text='role = "Frontend + Backend Developer"'></span>
+<span class="code__line type-line" data-text='focus = "UI / UX + Performans"'></span>
+<span class="code__line type-line" data-text='print(f"{} · {role}")'></span>
+</code></pre>
+        <div class="code__footer">
+          <span>styles.js</span>
+          <span class="code__pill">glass / mesh / glow</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--split" id="hakkimda">
+      <div class="section__header">
+        <h2>Hakkımda</h2>
+        <p>Eskişehir Osmangazi Üniversitesi Bilgisayar Programcılığı mezunuyum. Web ve mobil ürünlerde netlik, hız ve görsel kaliteye odaklanırım.</p>
+      </div>
+      <div class="split">
+        <div class="card card--glass">
+          <h3>Yaklaşım</h3>
+          <p>Arayüzlerde netlik, sade hiyerarşi ve tutarlı sistemler üzerine odaklanıyorum. Tasarım ve kodun aynı dili konuşması benim için kritik.</p>
+        </div>
+        <div class="card card--glass">
+          <h3>İşime Bakışım</h3>
+          <p>İnsanların hızlı kavradığı, üretime hazır ve ölçülebilir sonuç veren arayüzler üretmeyi hedefliyorum.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="yetenekler">
+      <div class="section__header">
+        <h2>Yetenekler</h2>
+        <p>Web ve mobil uygulamalarda pratik, üretilebilir çözümler.</p>
+      </div>
+      <div class="chips">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>React Native</span><span>PHP</span><span>Python</span><span>C#</span>
+      </div>
+    </section>
+
+    <section class="section" id="isler">
+      <div class="section__header">
+        <h2>İşim</h2>
+        <p>Ürün arayüzleri, kurumsal web siteleri ve mobil uygulamalar için uçtan uca geliştirme.</p>
+      </div>
+      <div class="work">
+        <article class="card">
+          <h3>UI/UX + Frontend</h3>
+          <p>Gerçek ürün hissi veren, temiz ve tutarlı arayüzler geliştiriyorum.</p>
+        </article>
+        <article class="card">
+          <h3>Web Uygulamaları</h3>
+          <p>Performanslı, ölçeklenebilir ve bakımı kolay frontend katmanları.</p>
+        </article>
+        <article class="card">
+          <h3>Mobil</h3>
+          <p>React Native ile modern, temiz ve hızlı mobil deneyimler.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projeler">
+      <div class="section__header">
+        <h2>Projeler</h2>
+        <p>Seçili çalışmalarım.</p>
+      </div>
+      <div class="projects">
+        <article class="project tilt">
+          <span class="shine" aria-hidden="true"></span>
+          <div class="project__meta">Web</div>
+          <h3>Kurumsal Site UI</h3>
+          <p>Temiz tipografi ve grid tabanlı düzen ile güven veren bir kurumsal görünüm.</p>
+          <div class="project__tags">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <a class="project__link" href="#">Detaylar</a>
+        </article>
+        <article class="project tilt">
+          <span class="shine" aria-hidden="true"></span>
+          <div class="project__meta">Mobil</div>
+          <h3>Alışkanlık Takip</h3>
+          <p>Basit etkileşimler ve net görsel sistem ile odaklı bir deneyim.</p>
+          <div class="project__tags">
+            <span>React Native</span><span>UX</span>
+          </div>
+          <a class="project__link" href="#">Detaylar</a>
+        </article>
+        <article class="project tilt">
+          <span class="shine" aria-hidden="true"></span>
+          <div class="project__meta">SaaS</div>
+          <h3>Dashboard</h3>
+          <p>Veri odaklı arayüzlerde netlik ve okunabilirlik önceliği.</p>
+          <div class="project__tags">
+            <span>React</span><span>Charts</span><span>Design System</span>
+          </div>
+          <a class="project__link" href="#">Detaylar</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--cta" id="iletisim">
+      <div class="section__header">
+        <h2>İletişim</h2>
+        <p>Bir proje konuşmak için yazabilirsiniz.</p>
+      </div>
+      <div class="cta">
+        <a class="btn btn--primary" href="mailto:ornek@mail.com">Mail Gönder</a>
+        <a class="btn btn--ghost" href="#top">Duman ile haberleş</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Mehmet Çoban</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
